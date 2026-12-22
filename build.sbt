@@ -34,5 +34,5 @@ scalafmtOnCompile := true
 sbtPlugin    := true
 scalaVersion := "2.12.21"
 
-libraryDependencies += "com.softwaremill.sttp.client3" %% "core"     % "3.11.0"
+libraryDependencies += "com.softwaremill.sttp.client3" %% "core"     % "3.11.1"
 libraryDependencies += "dev.zio"                       %% "zio-test" % "2.1.27" % Test
